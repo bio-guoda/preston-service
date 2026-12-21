@@ -40,10 +40,6 @@ server {
 
     proxy_read_timeout 1h;
 
-    if ($host = deeplinker.bio) {
-        return 301 https://$linker.bio$request_uri;
-    }
-
     location ~ "/\.well-known/genid/" {
         limit_except GET {
           deny all;
