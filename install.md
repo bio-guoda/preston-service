@@ -130,15 +130,15 @@ post-hook = ufw deny http
 # rsync examples from previous server
 
 ```
-sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@deeplinker.bio:/home/preston/preston-bhl .
+sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@linker.bio:/home/preston/preston-bhl .
 
-sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@deeplinker.bio:/home/preston/preston-obis .
+sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@linker.bio:/home/preston/preston-obis .
 
-sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@deeplinker.bio:/var/www/html/preston-obis .
+sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@linker.bio:/var/www/html/preston-obis .
 
-sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@deeplinker.bio:/var/www/html/preston-ala .
+sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@linker.bio:/var/www/html/preston-ala .
 
-sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@deeplinker.bio:/home/preston/preston-dataone .
+sudo -u preston rsync -avL -e "ssh -p 9934 -i /etc/preston/.ssh/id_rsa" preston@linker.bio:/home/preston/preston-dataone .
 ```
 
 ## Preston 
@@ -167,6 +167,8 @@ in /etc/hosts, add entries:
 ```
 sudo ln -s /var/lib/preston/nginx/preston.guoda.bio /etc/nginx/sites-enabled/preston.guoda.bio
 sudo ln -s /var/lib/preston/nginx/linker.bio /etc/nginx/sites-enabled/linker.bio
+sudo ln -s /var/lib/preston/nginx/deeplinker.bio /etc/nginx/sites-enabled/deeplinker.bio
+sudo ln -s /var/lib/preston/nginx/guoda.bio /etc/nginx/sites-enabled/guoda.bio
 ```
 
 ```
