@@ -27,7 +27,7 @@ proxy_cache_path /var/cache/prov/index levels=1:2 keys_zone=INDEX:10m max_size=6
 
 server {
 
-    server_name linker.bio deeplinker.bio;
+    server_name linker.bio;
 
     root /var/lib/preston/archives;
     index index.html;
@@ -182,10 +182,12 @@ server {
 
     listen [::]:443 ssl ipv6only=on; # managed by Certbot
     listen 443 ssl; # managed by Certbot
-    ssl_certificate /etc/letsencrypt/live/linker.bio-0001/fullchain.pem; # managed by Certbot
-    ssl_certificate_key /etc/letsencrypt/live/linker.bio-0001/privkey.pem; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/linker.bio/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/linker.bio/privkey.pem; # managed by Certbot
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
 
 
 
