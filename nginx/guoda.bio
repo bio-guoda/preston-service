@@ -29,7 +29,7 @@ server {
     index index.html;
 
     location ~ {
-        return 302 https://linker.bio;
+        return 301 https://linker.bio;
     }
 
 
